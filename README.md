@@ -75,7 +75,7 @@ index.html（星空 + 表单：姓名 / 年龄 / 祝愿）
 ## 怎么看
 
 ```powershell
-cd 3.0
+# 本分支的仓库根目录，直接启动
 python -m http.server 8000
 # 打开 http://localhost:8000/index.html
 ```
