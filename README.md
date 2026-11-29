@@ -50,7 +50,6 @@ index.html（星空 + 表单：姓名 / 年龄 / 祝愿）
 ## 目录结构
 
 ```
-3.0/
 ├── index.html              首页：星空 + 表单
 ├── html/
 │   ├── start.html          开始页：音乐控制 + iframe 承载后续流程
