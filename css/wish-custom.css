@@ -1,0 +1,18 @@
+/* wish.html 页面内联样式 */
+.star {
+	position: fixed;
+	background: white;
+	border-radius: 50%;
+	opacity: 0;
+	animation: twinkle var(--duration) ease-in-out infinite;
+	animation-delay: var(--delay);
+	box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+@keyframes twinkle {
+	0%, 100% { opacity: 0; }
+	50% { opacity: 1; }
+}
+.spacer {
+	display: block;
+	height: 1.5em;
+}

@@ -1,0 +1,92 @@
+/* index.html 专用样式 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+	background: linear-gradient(120deg, #4f0088 0%, #000000 100%);
+	height: 100vh;
+	overflow: hidden;
+	font-family: 'Arial', sans-serif;
+}
+.star {
+	position: fixed;
+	background: white;
+	border-radius: 50%;
+	opacity: 0;
+	animation: twinkle var(--duration) ease-in-out infinite;
+	animation-delay: var(--delay);
+	box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+@keyframes twinkle {
+	0%, 100% { opacity: 0; }
+	50% { opacity: 1; }
+}
+.container {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 100;
+}
+.content {
+	text-align: center;
+	color: white;
+}
+.content h1 {
+	font-size: 60px;
+	margin-bottom: 30px;
+	text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+	animation: glow 2s ease-in-out infinite;
+}
+@keyframes glow {
+	0%, 100% { text-shadow: 0 0 20px rgba(255, 255, 255, 0.5); }
+	50% { text-shadow: 0 0 40px rgba(255, 255, 255, 0.8); }
+}
+.input-group {
+	margin-bottom: 20px;
+}
+.input-group label {
+	display: block;
+	margin-bottom: 8px;
+	font-size: 18px;
+	color: white;
+	text-align: center;
+}
+.input-group input {
+	width: 300px;
+	padding: 15px 25px;
+	font-size: 18px;
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-radius: 30px;
+	background: rgba(255, 255, 255, 0.1);
+	color: white;
+	outline: none;
+	transition: all 0.3s ease;
+	text-align: center;
+}
+.input-group input::placeholder {
+	color: rgba(255, 255, 255, 0.6);
+}
+.input-group input:focus {
+	background: rgba(255, 255, 255, 0.2);
+	border-color: rgba(255, 255, 255, 0.8);
+	box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+.start-btn {
+	padding: 20px 60px;
+	font-size: 28px;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: white;
+	border: none;
+	border-radius: 50px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: 0 10px 30px rgba(102, 126, 234, 0.5);
+	margin-top: 20px;
+}
+.start-btn:hover {
+	transform: scale(1.1);
+	box-shadow: 0 15px 40px rgba(102, 126, 234, 0.7);
+}
