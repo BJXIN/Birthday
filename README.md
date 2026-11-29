@@ -51,7 +51,7 @@ index.html（frameset 分栏）
 ## 怎么看
 
 ```powershell
-cd 2.0
+# 本分支的仓库根目录，直接启动
 python -m http.server 8000
 # 打开 http://localhost:8000/index.html
 ```
