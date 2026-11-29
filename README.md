@@ -26,7 +26,6 @@ index.html （17 秒打字机）
 ## 目录结构
 
 ```
-1.0/
 ├── index.html              入口：终端打字机 + 倒计时跳转
 ├── html/
 │   └── birthday.html       主页面：粒子光带 + 逐字标题
