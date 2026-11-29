@@ -32,7 +32,6 @@ index.html（frameset 分栏）
 ## 目录结构
 
 ```
-2.0/
 ├── index.html              frameset 容器
 ├── html/
 │   ├── music.html          音乐栏（网易云外链）
