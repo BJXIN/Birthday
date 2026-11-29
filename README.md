@@ -42,7 +42,7 @@ index.html （17 秒打字机）
 ## 怎么看
 
 ```powershell
-cd 1.0
+# 本分支的仓库根目录，直接启动
 python -m http.server 8000
 # 打开 http://localhost:8000/index.html
 ```
